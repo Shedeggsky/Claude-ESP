@@ -147,7 +147,7 @@ pcall(function()
         for _, f in ipairs(listfiles(DIR .. "/Songs")) do
             local n = f:match("([^/\\]+)$") or f
             local l = n:lower()
-            if l:match("%.mp3$") or l:match("%.ogg$") or l:match("%.wav$") then
+            if l:match("%.mp3$") or l:match("%.ogg$") or l:match("%.wav$") or l:match("%.m4a$") or l:match("%.opus$") then
                 songs[#songs + 1] = { name = uniqueName((n:gsub("%.%w+$", ""))), id = getcustomasset(f), file = true }
             end
         end
