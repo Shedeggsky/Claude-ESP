@@ -9,7 +9,7 @@
 ![Roblox](https://img.shields.io/badge/Roblox-Luau-E2231A?style=for-the-badge&logo=roblox&logoColor=white)
 ![Rayfield](https://img.shields.io/badge/UI-Rayfield%20Gen2-7C3AED?style=for-the-badge)
 ![Orion](https://img.shields.io/badge/Config%20menu-Orion-0EA5E9?style=for-the-badge)
-![Version](https://img.shields.io/badge/version-4.1%20Christmas-D97757?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-5%20Christmas-D97757?style=for-the-badge)
 ![Vibecoded](https://img.shields.io/badge/vibecoded-100%25-ff69b4?style=for-the-badge)
 ![Made with Claude](https://img.shields.io/badge/made%20with-Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
@@ -40,7 +40,7 @@ If something breaks, that's part of the fun: open an issue and describe what hap
 
 ---
 
-## 🎄 Latest update: v4.1 — Christmas Update
+## 🎄 Latest update: v5 — Overdrive
 
 Released **2026-12-03**
 
