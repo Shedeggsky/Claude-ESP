@@ -380,6 +380,7 @@ This project is for **educational and entertainment purposes**. Using scripts in
 - **[Orion](https://github.com/jensonhirst/Orion)** by jensonhirst, the startup config menu
 - **Claude** by Anthropic, which wrote the code 🦀
 - Everything else: vibes
+- **Myself**, who gave prompts, waited for 5 hours and get tortured by the limit.
 
 <div align="center">
 
